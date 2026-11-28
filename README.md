@@ -420,24 +420,6 @@ A technology-driven project focused on creating a smarter and more accessible di
   💙 <strong>1,741+ people following my journey on LinkedIn</strong>
 </p>
 
----
-
-<h2 align="center">🐍 My Contribution Journey</h2>
-
-<div align="center">
-
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/MansiTiwary/MansiTiwary/output/github-snake-dark.svg" />
-
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/MansiTiwary/MansiTiwary/output/github-snake.svg" />
-
-    <img alt="Snake Contribution Animation"
-      src="https://raw.githubusercontent.com/MansiTiwary/MansiTiwary/output/github-snake-dark.svg" />
-  </picture>
-
-</div>
 
 ---
 <p align="center">
