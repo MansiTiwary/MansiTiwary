@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://mansitiwary.github.io/MansiTiwary-portfolio/">
-    <img src="assets/cube-animation.gif" width="600" alt="Visit my portfolio — a glowing cyan and violet cube rotates, scatters into 27 pieces, and reforms." />
+    <img src="assets/cube-animation.svg" width="100%" alt="Visit my portfolio — a glowing cyan and violet cube rotates, scatters into 27 pieces, and reforms." />
   </a>
 </p>
 
