@@ -280,11 +280,17 @@ A technology-driven project focused on creating a smarter and more accessible di
 
 ---
 
-# 📈 Contribution Activity
+# 🐍 Contribution Universe
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MansiTiwary&theme=tokyo-night&hide_border=true&area=true" alt="Mansi's Contribution Activity Graph" />
-</p>
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Every+Commit+Counts;Watch+My+Contributions+Come+Alive;Code.+Commit.+Contribute.+Repeat." alt="Contribution Animation"/>
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/MansiTiwary/MansiTiwary/snake-output/github-snake-neon.svg" alt="GitHub Snake Animation" width="100%"/>
+
+</div>
 
 ---
 
