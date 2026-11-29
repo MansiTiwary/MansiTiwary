@@ -438,7 +438,7 @@ A technology-driven project focused on creating a smarter and more accessible di
   <a href="https://www.linkedin.com/feed/followers/">View LinkedIn Followers →</a>
 </p>
 
-<p align="center"> 🌐 <strong>Portfolio:</strong> <a href="https://mansitiwary.github.io/MansiTiwary-portfolio/">MansiTiwary-portfolio/</a> </p>
+<p align="center"> 🌐 <strong>Portfolio:</strong> <a href="https://mansitiwary.github.io/MansiTiwary-portfolio/">MansiTiwary-portfolio</a> </p>
 <h3 align="center"> ✨ Code • Learn • Build • Innovate ✨ </h3>
 
 <p align="center"> ⭐ Thanks for visiting my profile! </p>
