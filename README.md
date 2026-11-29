@@ -417,7 +417,7 @@ A technology-driven project focused on creating a smarter and more accessible di
 </p>
 
 <p align="center">
-  💙 <strong>1,741+ people following my journey on LinkedIn</strong>
+  💙 <strong>1,856+ people following my journey on LinkedIn</strong>
 </p>
 
 
@@ -426,7 +426,7 @@ A technology-driven project focused on creating a smarter and more accessible di
   <a href="https://www.linkedin.com/feed/followers/">View LinkedIn Followers →</a>
 </p>
 
-<p align="center"> 🌐 <strong>Portfolio:</strong> <a href="https://mansi17portfolio.vercel.app/">mansi17portfolio.vercel.app</a> </p>
+<p align="center"> 🌐 <strong>Portfolio:</strong> <a href="https://mansitiwary.github.io/MansiTiwary-portfolio/">MansiTiwary-portfolio/</a> </p>
 <h3 align="center"> ✨ Code • Learn • Build • Innovate ✨ </h3>
 
 <p align="center"> ⭐ Thanks for visiting my profile! </p>
